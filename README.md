@@ -132,7 +132,7 @@ flutter build apk --release
 
 | Version | Link | Size |
 |---------|------|------|
-| v1.0.0 | [Download APK](https://github.com/aniket9787/TriviaX/releases/download/v1.0.0/app-release.apk) | ~15 MB |
+| v1.0.0 | [Download APK](https://github.com/aniket9787/TriviaX/releases/download/v1.0.0/TriviaX.apk) | ~15 MB |
 
 ---
 
