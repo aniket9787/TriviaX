@@ -7,13 +7,15 @@ A quiz app built with Flutter that pulls questions from a trivia API and lets ad
 ![Flutter](https://img.shields.io/badge/Flutter-3.16+-blue?logo=flutter)
 ![Dart](https://img.shields.io/badge/Dart-3.2+-blue?logo=dart)
 ![License](https://img.shields.io/badge/license-MIT-green)
-[![Download](https://img.shields.io/github/v/release/aniket9787/TriviaX?color=blue&label=download)](https://github.com/aniket9787/TriviaX/releases)
+[![Download](https://img.shields.io/github/v/release/aniket9787/TriviaX?color=blue&label=download)](https://github.com/aniket9787/TriviaX/releases/tag/v1.0.0)
 
 ---
 
 ## Download APK
 
-**[Download v1.0.0 APK](https://github.com/aniket9787/TriviaX/releases/download/v1.0.0/app-release.apk)** (15MB, Android 5.0+)
+**[Download v1.0.0 APK](https://github.com/aniket9787/TriviaX/releases/tag/v1.0.0)** (15MB, Android 5.0+)
+
+Click the link above, then download the APK file from the release page.
 
 [View all releases](https://github.com/aniket9787/TriviaX/releases)
 
@@ -42,11 +44,12 @@ A quiz app built with Flutter that pulls questions from a trivia API and lets ad
 ## How to Use
 
 **To play:**
-1. Download the APK above
-2. Install on your Android device
-3. Open the app
-4. Choose Easy, Medium, or Hard
-5. Start answering
+1. Go to [Releases](https://github.com/aniket9787/TriviaX/releases/tag/v1.0.0)
+2. Download the APK file
+3. Install on your Android device
+4. Open the app
+5. Choose Easy, Medium, or Hard
+6. Start answering
 
 **To create quizzes:**
 1. Tap person icon in top-right
@@ -130,13 +133,18 @@ flutter build apk --release
 
 ## Download
 
-| Version | Link | Size |
-|---------|------|------|
-| v1.0.0 | [Download APK](https://github.com/aniket9787/TriviaX/releases/download/v1.0.0/TriviaX.apk) | ~15 MB |
+| Version | Download Page | Size |
+|---------|---------------|------|
+| v1.0.0 | [Release Page](https://github.com/aniket9787/TriviaX/releases/tag/v1.0.0) | ~15 MB |
 
 ---
+
 
 **Aniket**
 - GitHub: [@aniket9787](https://github.com/aniket9787)
 - Project: [github.com/aniket9787/TriviaX](https://github.com/aniket9787/TriviaX)
 
+---
+
+⭐ Star this repo if you found it useful
+```
